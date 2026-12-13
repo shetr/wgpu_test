@@ -1,3 +1,5 @@
+use wgpu_test::run;
+
 fn main() {
-    println!("Hello, world!");
+    run().unwrap();
 }
